@@ -24,7 +24,7 @@
 
 ### 🧰 Tech Stack & Tools
 
-<p align="center"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=cs,python,cpp,dotnet,arduino,raspberrypi,powershell,linux,windows,mysql,html,css,js,php,opencv,solidity&theme=dark&perline=8" /> </a> </p>
+<p align="center"> <a href="https://skillicons.dev"> <img src="https://skillicons.dev/icons?i=cs,python,cpp,rust,dotnet,arduino,raspberrypi,powershell,linux,windows,mysql,html,css,js,php,opencv,solidity&theme=dark&perline=8" /> </a> </p>
 
 <br>
 
