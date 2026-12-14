@@ -40,9 +40,11 @@
 
 ### 📈 GitHub Stats
 
+<!-- 
 <div align="center">
   <img src="https://github-profile-trophy-rust.vercel.app/?username=furkan-o&theme=dark_lover&no-frame=true&no-bg=true&margin-w=15" alt="Trophies" />
 </div>
+-->
 
 <br>
 
